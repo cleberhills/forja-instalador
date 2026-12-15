@@ -1,5 +1,5 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "notas": "Atualização sem chave: o Forja agora busca as versões novas no instalador público. Assinatura do autor na tela de Atualizações."
+  "versionCode": 15,
+  "versionName": "2.4",
+  "notas": "Atualização obrigatória: ao abrir, o Forja confere se há versão nova e já baixa e instala. No Android 12 ou mais novo, depois desta, as próximas instalam sem pedir confirmação."
 }
