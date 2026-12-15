@@ -1,5 +1,5 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "notas": "Atualização direto no app: o Forja avisa quando sai versão nova e instala por cima, sem perder seus dados."
+  "versionCode": 14,
+  "versionName": "2.3",
+  "notas": "Atualização sem chave: o Forja agora busca as versões novas no instalador público. Assinatura do autor na tela de Atualizações."
 }
