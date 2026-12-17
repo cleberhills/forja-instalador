@@ -1,5 +1,5 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "notas": "Todos os 1.050 exercícios agora têm imagem: 129 que estavam sem foto (como burpee, polichinelo e ponte) ganharam ilustração com início e fim do movimento e o músculo trabalhado em vermelho."
+  "versionCode": 18,
+  "versionName": "2.7",
+  "notas": "Corrida na rua, esteira, caminhada, registro à mão, relógio e arquivos agora somam juntos: semana, mês e total desde o início, com o detalhe de cada tipo. O Progresso mostra os km e marca os dias de corrida no calendário."
 }
