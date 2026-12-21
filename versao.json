@@ -1,5 +1,5 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "notas": "Novo Coach Forja na tela inicial: avisa quando é hora de descansar, quando a carga sobe, quando um treino ficou para trás, quando o músculo ainda está se recuperando e quando a corrida subiu rápido demais. Tem resumo da semana e semana leve com um toque. Tudo funciona sem internet."
+  "versionCode": 20,
+  "versionName": "2.9",
+  "notas": "Escolha de músculos refeita: frente e costas aparecem juntas, com desenho próprio das costas. Agora dá para marcar dorsais, meio das costas, trapézio e lombar, além de regiões do peito, ombros, abdômen e glúteos, adutores e pescoço. A biblioteca também filtra por essas regiões."
 }
