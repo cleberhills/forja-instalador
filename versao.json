@@ -1,5 +1,5 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "notas": "Corrida na rua, esteira, caminhada, registro à mão, relógio e arquivos agora somam juntos: semana, mês e total desde o início, com o detalhe de cada tipo. O Progresso mostra os km e marca os dias de corrida no calendário."
+  "versionCode": 19,
+  "versionName": "2.8",
+  "notas": "Novo Coach Forja na tela inicial: avisa quando é hora de descansar, quando a carga sobe, quando um treino ficou para trás, quando o músculo ainda está se recuperando e quando a corrida subiu rápido demais. Tem resumo da semana e semana leve com um toque. Tudo funciona sem internet."
 }
