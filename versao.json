@@ -1,5 +1,5 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "notas": "Escolha de músculos refeita: frente e costas aparecem juntas, com desenho próprio das costas. Agora dá para marcar dorsais, meio das costas, trapézio e lombar, além de regiões do peito, ombros, abdômen e glúteos, adutores e pescoço. A biblioteca também filtra por essas regiões."
+  "versionCode": 21,
+  "versionName": "3.0",
+  "notas": "Ficha do exercício mais completa: erros comuns, dicas, segurança e alternativas para o mesmo músculo, com troca direta no treino. Nova calculadora de anilhas nos exercícios com barra. E 99 exercícios ganharam passo a passo completo."
 }
